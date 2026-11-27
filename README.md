@@ -38,6 +38,17 @@ A survival arcade game where every monster you destroy rises again as a skeleton
 - **Topple the bosses.** Every fifth wave a boss comes: the Bone Colossus (ground slams), the Swarm Queen (a brood of imps) and the Cursed Knight (charges through your ranks). Bring one down and it rises as a giant skeleton on your side.
 - The monsters get tougher and more numerous every wave. If your health runs out, you join the dead.
 
+## The coin slot
+
+An Arcade Phantasm cabinet:
+
+- **C** inserts a coin. Coins are free and endless, so honest players pretend they're real money.
+- A game costs one coin to start.
+- When you run out of lives, **CONTINUE?** counts down from 10. A coin buys a life and you carry on right where
+  you were.
+- Credits carry over from one Arcade Phantasm cabinet to the next.
+- On a phone, tap **COIN**.
+
 ## Controls
 
 | | Keyboard + mouse | Phone / tablet |
